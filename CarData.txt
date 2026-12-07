@@ -1,48 +1,64 @@
-date,time,brand,model,color,rarity,how much i like it
-
-12/10,8:40,BMW,i8,white,7,8
-12/10,8:44,Porsche,GT3 RS,orange,7,7
-12/10,8:43,BMW,X5 M,charcoal gray,7,8
-12/10,8:48,Porsche,Macan S,black,6,6
-
-13/10,8:50,BMW,i8,white,6,8
-13/10,8:55,BMW,340i,blue,6,9
-13/10,15:53,BMW,325Ci E46,green,5,8
-13/10,16:29,Audi,RS6,gray,6,8
-
-15/10,8:11,Volkswagen,Golf-R,silver,5,6
-15/10,8:12,BMW,M140i,black,7,8
-15/10,8:14,Audi,RS7 e-tron,gray,6,8
-15/10,8:15,Audi,TT MK1,gray,3,6
-
-16/10,11:05,Range Rover,Evoque Sport,red,5,5
-16/10,11:37,Porsche,GT4,white,6,7
-16/10,11:37,BMW,XM,black,7,8
-16/10,11:38,Audi,RS Q3,gray,5,5
-
-17/10,18:43,BMW,E46,green,8,9
-17/10,18:46,Mercedes-Benz,C63,black,8,9
-17/10,18:53,Audi,S5 V6T,black,7,8
-17/10,18:53,BMW,Z4,silver,3,8
-17/10,18:53,BMW,M4 Competition,blue,6,8
-17/10,18:56,Audi,RS Q5,blue,5,7
-
-22/10,11:06,Audi,R8,silver,6,8
-22/10,11:07,BMW,XM,black,7,8
-22/10,11:19,BMW,E30 318i,white,5,8
-
-23/10,11:56,Mercedes,SL55,black,8,9
-
-24/10,13:05,BMW,E92 M3,blue,7,10
-24/10,13:09,Honda,NSX,red,8,10
-24/10,13:12,Nissan,350Z,orange,6,7
-
-25/10,17:49,Toyota,Supra MK3,white,9,8
-
-26/10,8:11,Audi,S3,silver,6,6
-
-2/11,8:40,Nissan,R35 GT-R,gray,7,8		
-2/11,8:44,Ferarri,SF90,red,9,8
-2/11,8:44,Lamborghini,Aventador,black,9,8
-
-3/11,8:39,Toyota,MR2,grey,5,8
+4/11,8:42,BMW,M3 Competition,black,8,9
+4/11,8:46,Audi,RS3,green,7,8
+4/11,8:51,Mercedes-Benz,A45 AMG,white,6,7
+4/11,9:02,Porsche,911 Carrera,blue,7,9
+5/11,8:35,BMW,M340i,gray,6,8
+5/11,8:41,Volkswagen,Golf GTI,red,5,7
+5/11,8:49,Audi,RS5,black,7,8
+5/11,9:12,Jaguar,F-Type,blue,8,9
+6/11,8:38,Toyota,GR Yaris,white,6,8
+6/11,8:44,BMW,M2,orange,8,9
+6/11,8:53,Mercedes-Benz,AMG GT,black,9,10
+6/11,9:05,Audi,S4,gray,5,7
+7/11,11:20,Porsche,Cayman GTS,red,7,9
+7/11,11:34,BMW,530d,blue,4,6
+7/11,11:42,McLaren,720S,orange,10,10
+7/11,12:05,Mini,John Cooper Works,green,5,7
+8/11,8:33,Nissan,370Z,black,6,8
+8/11,8:40,Audi,RS4 Avant,white,7,9
+8/11,8:47,BMW,M5,gray,8,9
+8/11,9:01,Mercedes-Benz,A35 AMG,blue,5,7
+9/11,13:15,Ford,Mustang GT,red,7,9
+9/11,13:22,Porsche,Panamera,black,6,7
+9/11,13:31,BMW,330e,white,4,6
+9/11,13:46,Lamborghini,Huracan,green,10,10
+10/11,8:39,Audi,TTS,blue,6,8
+10/11,8:45,BMW,M135i,gray,6,7
+10/11,8:52,Jaguar,XF S,black,5,7
+10/11,9:04,Toyota,GR86,red,7,9
+11/11,8:36,Porsche,911 Turbo S,white,9,10
+11/11,8:43,Mercedes-Benz,C43 AMG,gray,6,8
+11/11,8:50,BMW,840i,blue,6,8
+11/11,9:02,Audi,SQ5,black,5,7
+12/11,10:15,Ferrari,488 GTB,red,10,10
+12/11,10:28,BMW,M240i,white,6,8
+12/11,10:35,Volkswagen,Scirocco R,blue,5,7
+12/11,10:49,Alfa Romeo,Giulia Quadrifoglio,green,9,10
+13/11,8:40,Audi,RS6 Avant,black,8,9
+13/11,8:46,BMW,635d,gray,5,7
+13/11,8:53,Porsche,718 Boxster,orange,7,9
+13/11,9:07,Mercedes-Benz,E63 AMG,white,8,9
+14/11,12:11,Honda,Civic Type R,red,7,9
+14/11,12:19,BMW,440i,blue,6,8
+14/11,12:27,Audi,S3,white,5,7
+14/11,12:39,Maserati,GranTurismo,black,9,9
+15/11,8:32,Toyota,Supra MK5,yellow,8,9
+15/11,8:39,BMW,M4,gray,8,9
+15/11,8:47,Mercedes-Benz,CLA45 AMG,blue,6,8
+15/11,9:01,Porsche,Macan GTS,red,7,8
+16/11,14:05,Land Rover,Defender 110,green,6,7
+16/11,14:13,Audi,RS7,black,8,9
+16/11,14:21,BMW,Z3,silver,6,9
+16/11,14:34,Ford,Focus RS,blue,7,9
+17/11,8:37,Nissan,Silvia S15,white,9,10
+17/11,8:44,BMW,E36 M3,red,9,10
+17/11,8:51,Subaru,WRX STI,blue,7,9
+17/11,9:03,Mercedes-Benz,SLK55 AMG,silver,7,8
+18/11,11:10,Porsche,911 GT3,green,10,10
+18/11,11:18,Audi,R8 V10,gray,9,10
+18/11,11:26,BMW,i4 M50,black,5,7
+18/11,11:39,Chevrolet,Camaro SS,yellow,8,9
+19/11,8:41,Renault,Megane RS,orange,6,8
+19/11,8:48,BMW,M760Li,black,7,8
+19/11,8:55,Jaguar,F-Pace SVR,gray,7,8
+19/11,9:08,Porsche,911 Targa,blue,8,10
